@@ -1,0 +1,89 @@
+{
+  "barangays": [
+    {
+      "id": "moras",
+      "name": "Moras de la Paz",
+      "x": 22,
+      "y": 30
+    },
+    {
+      "id": "poblacion",
+      "name": "Poblacion",
+      "x": 52,
+      "y": 48
+    },
+    {
+      "id": "san-bartolome",
+      "name": "San Bartolome",
+      "x": 74,
+      "y": 26
+    },
+    {
+      "id": "san-matias",
+      "name": "San Matias",
+      "x": 30,
+      "y": 70
+    },
+    {
+      "id": "san-vicente",
+      "name": "San Vicente",
+      "x": 80,
+      "y": 62
+    },
+    {
+      "id": "sto-rosario",
+      "name": "Santo Rosario (Pau)",
+      "x": 55,
+      "y": 82
+    },
+    {
+      "id": "sapa",
+      "name": "Sapa (Santo Niño)",
+      "x": 46,
+      "y": 18
+    }
+  ],
+  "categories": [
+    {
+      "id": "pain-fever",
+      "name": "Pain & Fever",
+      "color": "#E8664F"
+    },
+    {
+      "id": "cough-cold",
+      "name": "Cough & Cold",
+      "color": "#3C8DDB"
+    },
+    {
+      "id": "vitamins",
+      "name": "Vitamins",
+      "color": "#F2A93B"
+    },
+    {
+      "id": "maintenance",
+      "name": "Maintenance",
+      "color": "#7A5CC7"
+    },
+    {
+      "id": "antibiotics",
+      "name": "Antibiotics",
+      "color": "#2E9E8A"
+    },
+    {
+      "id": "first-aid",
+      "name": "First Aid",
+      "color": "#D9475E"
+    },
+    {
+      "id": "mother-baby",
+      "name": "Mother & Baby",
+      "color": "#E28AB4"
+    },
+    {
+      "id": "personal-care",
+      "name": "Personal Care",
+      "color": "#4FA3A5"
+    }
+  ],
+  "generated": "2026-12-18"
+}
