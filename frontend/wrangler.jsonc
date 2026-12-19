@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers static assets config.
+  // Deploy: npx wrangler deploy   (run inside frontend/, after npm run build)
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "stotomas",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // Unknown paths like /shop or /appointment serve index.html so React Router works.
+    "not_found_handling": "single-page-application"
+  }
+}

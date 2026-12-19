@@ -49,11 +49,19 @@ npm run dev
 
 ## Paano i-deploy (FREE)
 
+**Cloudflare Workers (gamit mo ngayon):**
+- Root directory: `frontend`
+- Build command: `npm run build`
+- Deploy command: `npx wrangler deploy`
+
+Nasa `frontend/wrangler.jsonc` ang settings (name `stotomas`, `dist` folder, at SPA mode para gumana ang `/shop`, `/appointment` at iba pa kahit i-refresh). Huwag nang maglagay ng `_redirects` file, kasi iyon ang nagpa-fail ng deploy dati.
+
+
 **Netlify drag-and-drop (pinakamadali):** pumunta sa https://app.netlify.com/drop at i-drag ang `frontend/dist` folder. Tapos na.
 
 **Vercel:** i-push sa GitHub → New Project → Root Directory: `frontend` → Deploy. (May `vercel.json` na para gumana ang mga links.)
 
-**GitHub Pages / Cloudflare Pages:** i-upload ang laman ng `frontend/dist`. May `404.html` at `_redirects` na para hindi mag-404 ang `/shop` at iba pa.
+**GitHub Pages / Cloudflare Pages:** i-upload ang laman ng `frontend/dist`. May `404.html` na para hindi mag-404 ang `/shop` at iba pa.
 
 ## Magdagdag o mag-edit ng product
 
